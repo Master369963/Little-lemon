@@ -1,10 +1,9 @@
 import styles from './Reviews.module.scss'
-import { Navigation, Pagination, Scrollbar, A11y } from 'swiper';
+import { Navigation, Pagination, Scrollbar, A11y } from 'swiper/modules';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import ReviewCard from './ReviewCard';
 import 'swiper/css';
 import 'swiper/css/navigation';
-import 'swiper/less/pagination';
 import reviews from './data/reviewData'
 
 const Reviews = () => {

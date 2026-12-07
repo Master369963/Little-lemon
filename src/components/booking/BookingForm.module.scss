@@ -67,6 +67,11 @@
       font-size: 20px;
       transform: translateY(-50%);
     }
+
+    // react-datepicker dropped this width from its own CSS after 4.10.
+    :global(.react-datepicker-wrapper) {
+      width: 100%;
+    }
   }
 
   p {

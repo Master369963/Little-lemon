@@ -35,9 +35,9 @@
 
 :global {
 
-  .swiper-button-next:after,
-  .swiper-button-prev:after {
-    color: rgba($color-secondary_01, 0.8);
-    font-size: 30px;
+  // Swiper 10+ draws the arrows as SVG and colors them with this variable.
+  .swiper-button-next,
+  .swiper-button-prev {
+    --swiper-navigation-color: #{rgba($color-secondary_01, 0.8)};
   }
 }

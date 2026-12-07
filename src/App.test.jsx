@@ -9,7 +9,7 @@ import BookingForm from './components/booking/BookingForm';
 // });
 
 test('Renders the BookingForm heading', () => {
-  render(<BookingForm timeSlot={['17: 00', '17: 30']} />)
+  render(<BookingForm timeSlot={[{ date: new Date(), time: ['17:00', '17:30'] }]} />)
   const headingElement = screen.getByText("Make a booking")
   expect(headingElement).toBeInTheDocument()
 })
